@@ -1,0 +1,3 @@
+flutter_bloc get_it go_router injectable equatable dio freezed_annotation json_annotation flutter_secure_storage sqflite logger intl jwt_decoder path connectivity_plus dartz flutter_dotenv json_serializable freezed build_runner injectable_generator
+
+flutter pub add flutter_bloc get_it go_router injectable equatable dio freezed_annotation json_annotation flutter_secure_storage sqflite logger intl jwt_decoder path connectivity_plus dartz flutter_dotenv

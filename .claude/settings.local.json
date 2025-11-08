@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter clean)",
+      "Bash(flutter build apk --debug)",
+      "Bash(flutter analyze)",
+      "Bash(dart run build_runner build --delete-conflicting-outputs)",
+      "Bash(find lib -name \"*.dart\" -type f -exec sed -i \"s/scan_me_app/scan_me_app/g\" {} +)",
+      "Bash(if [ -d \"java/com/scanme/app\" ])",
+      "Bash(then mkdir -p java/com/scanme/app)",
+      "Bash(fi)",
+      "Bash(if [ -d \"kotlin/com/scanme/app\" ])",
+      "Bash(then mkdir -p kotlin/com/scanme/app)",
+      "Bash(flutter pub get)",
+      "Bash(tree:*)",
+      "Bash(git rm:*)",
+      "Bash(git remote:*)",
+      "Bash(git init)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

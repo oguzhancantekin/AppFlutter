@@ -1,0 +1,1 @@
+kullanıcı uuid si byte 16 olarak tutulmalı şifre hashli olarak tutulamlı emailde index olmalı kullanıcı uuidsinde index olmalı
